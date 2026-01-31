@@ -746,7 +746,7 @@ const SistemaOrcamentoMarmore = () => {
                           </button>
                           <button
                             onClick={() => {
-                              if (confirm('Deseja realmente excluir este material?')) {
+                              if (window.confirm('Deseja realmente excluir este material?')) {
                                 setMateriais(materiais.filter(m => m.id !== mat.id));
                               }
                             }}
@@ -817,7 +817,7 @@ const SistemaOrcamentoMarmore = () => {
                               <button
                                 onClick={(e) => {
                                   e.stopPropagation();
-                                  if (confirm('Deseja realmente excluir este orçamento?')) {
+                                  if (window.confirm('Deseja realmente excluir este orçamento?')) {
                                     setOrcamentos(orcamentos.filter(o => o.id !== orc.id));
                                   }
                                 }}
@@ -1927,7 +1927,6 @@ const AmbienteCard = ({ ambiente, materiais, onAdicionarPeca }) => {
                         recorte: 0,
                         pes: 0
                       });
-                      setMostrandoPreviewAcabamento(null);
                       setMostrarForm(false);
                     } else {
                       alert('Por favor, preencha o nome, altura e comprimento da peça!');
